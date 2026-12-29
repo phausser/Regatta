@@ -103,7 +103,8 @@ Kursindikatoren werden im Spiel-Canvas gezeichnet: alle Dreiecke liegen ca. 100 
 
 - Server: `server/app.py` (Flask + SQLite)
 - Start: `cd server && python app.py`
-- Default-URL im Client: `http://localhost:5000`
+- Produktion: `~/service/regatta/` auf Contabo, API `https://regatta.binaerraum.de/api`
+- Default-URL im Client: `https://regatta.binaerraum.de/api` (`window.GEOSAIL_SCORE_API` überschreibt)
 - Alternative URL: vor dem Spielstart `window.GEOSAIL_SCORE_API = 'http://localhost:5050'` setzen
 - `GET /health` prüft Serverstatus
 - `POST /start-session` erzeugt Session-ID und Secret beim Rennstart
