@@ -39,6 +39,21 @@ Minimalistische 2D-Segel-Regatta-Simulation im Browser. Top-Down, geometrischer 
 
 Der Server speichert die globalen Top-5-Bestzeiten in SQLite.
 
+### Produktion (Contabo)
+
+Live-API: https://regatta.binaerraum.de/api — der Client nutzt das als Default (`js/scoreApi.js`).
+
+```
+~/service/regatta/
+├── app.py
+├── highscores.db
+├── requirements.txt
+├── start.sh
+└── .venv/
+```
+
+nginx proxied `/api/` auf `127.0.0.1:5000`. Start: `~/service/regatta/start.sh`.
+
 ### Installation
 
 ```bash
